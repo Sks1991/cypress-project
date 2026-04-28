@@ -1,0 +1,43 @@
+// import MatchPage from "../pages/matchPage"
+
+describe('Single Player Widget', () => {
+    it('Single Player Widget', () => {
+        cy.openClub("wolves_stage")  
+
+        // cy.wait(2000)
+        cy.get('#2561901').click({ force: true })
+        // cy.wait(2000)
+        cy.get('#players-tab').click({ force: true })
+        // cy.wait(2000)
+        cy.get('#heading0').click()
+        cy.wait(5000)
+        cy.visit('https://wolves.plnt.tv/games/2025-26/wolves-vs-mancity-16aug2025/player-plus?widget=single-player#516939')
+        cy.wait(5000)
+        cy.get('#lastgamepasses').click({force: true})
+        // cy.wait(2000)
+        cy.get('#last_game > .text-center > .btn').click({force: true})
+        // cy.wait(2000)
+        cy.get('.btn-close').click({ force: true })
+        // cy.wait(2000)
+        cy.get('#season-to-date-tab').click({force: true})
+        // cy.wait(2000)
+        cy.get('#season_to_date > .player-stats-outer > :nth-child(1) > .checkbox_img > label').click({ force: true })
+        // cy.wait(2000)
+        cy.get('#last_game > .text-center > .btn').click({force: true})
+        // cy.wait(2000)
+        cy.get('.vjs-play-control').click({force: true})
+        // cy.wait(2000)
+        cy.get('.btn-close').click({ force: true })
+        cy.get('#match-played-tab').click({force: true})
+        cy.wait(2000)
+        cy.get('#heading-186018224 > .accordion-header > app-statics-gameinfo-component > #selected-team').click({force: true})
+        //  cy.wait(2000)
+        cy.get('#match-playedpasses186018224').click({force: true})
+        // cy.wait(2000)
+        cy.get('#collapse-186018224 > .text-center > .btn').click({force: true})
+        cy.wait(5000)
+        cy.get('.btn-close').click({force: true})
+
+   
+    })  
+})

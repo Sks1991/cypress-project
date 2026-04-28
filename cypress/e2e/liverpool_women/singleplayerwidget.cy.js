@@ -1,0 +1,30 @@
+describe('Single Player Widget Page', () => {
+    it('Single Player Widget Page', () => {
+        cy.openClub("liverpool_women")
+        
+        // cy.wait(2000)
+        cy.get('#2475039').click({ force: true })
+        // cy.wait(2000)
+        cy.get('#players-tab').click({ force: true })
+        // cy.wait(2000)
+        cy.get('#heading0').click({ force: true })
+        cy.wait(10000)
+        cy.visit('https://lfcwomen.plnt.tv/games/2024-25/liverpoolwomen-vs-manchestercitywomen-13oct2024/player-plus?widget=single-player#96382')
+        cy.wait(10000)
+        cy.get('#lastgamepasses').click({force: true})
+        // cy.wait(2000)
+        cy.get('#last_game > .text-center > .btn').click({force: true})
+        // cy.wait(2000)
+        cy.get('.btn-close').click({ force: true })
+        // cy.wait(2000)
+        cy.get('#season-to-date-tab').click({force: true})
+        // cy.wait(2000)
+        cy.get('.player-actions').contains('Tackles').click({ force: true })
+        // cy.wait(2000)
+        cy.get('#last_game > .text-center > .btn').click({force: true})
+        // cy.wait(3000)
+        cy.get('.vjs-play-control').click({force: true})
+   
+
+    })
+})

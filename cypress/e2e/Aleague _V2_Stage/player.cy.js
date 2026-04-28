@@ -1,0 +1,22 @@
+describe('Player Page',()=>{
+    it('Player Page',()=>{
+        cy.openClub("aleague_v2_stage")
+        
+        // cy.wait(2000)
+        cy.get('#mcy-vs-ccm-3june2023').click({force:true})
+        // cy.wait(2000)
+        cy.get(':nth-child(3) > .btn').click({force:true})
+        // cy.wait(2000)
+        cy.get('#heading1').click({force:true})
+        // cy.wait(2000)
+        cy.get('#collapse1 > .card-body > .mb-1 > .col-sm-12 > :nth-child(2) > .checkbox_img > label > .player-actions > :nth-child(1)').click({force:true})
+        cy.wait(2000)        
+        cy.get('#collapse1 > .card-body > .mb-1 > .col-sm-12 > .text-center > .btn').click({force:true})       
+        // cy.wait(2000)
+        cy.get('#collapse1>.card-body>.player-timeline >>.col-6>.btn-primary').contains(' Play First Half Game').click({force:true})
+        // cy.wait(2000)
+        // cy.get('.swal2-confirm').click({force:true})
+        // cy.wait(2000)
+        // cy.get('#collapse1>.card-body>.player-timeline >>.col-6>.btn-primary').contains(' Play Second Half Game').click({force:true})
+    })
+})

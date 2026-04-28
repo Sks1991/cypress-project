@@ -1,0 +1,20 @@
+describe('Match Page',()=>{
+    it('Match Page',()=>{
+        cy.openClub("sufc_stage")
+            
+        // cy.wait(2000)
+        cy.get('.btn').click({force:true})
+        // cy.wait(2000)
+        cy.get('#2566371').click({force:true})
+        // cy.wait(2000)
+        cy.get('#actions-tab').click({force:true})
+        // cy.wait(2000)
+        cy.get('#goal').click({force:true})
+        // cy.wait(2000)
+        cy.get('.fixed-wrapper > .btn').click({force:true})
+        // cy.wait(2000)
+        cy.get('#penalty').click({force:true})
+        // cy.wait(2000)
+        cy.get('.fixed-wrapper > .btn').click({force:true})
+    })
+})

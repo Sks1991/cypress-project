@@ -1,0 +1,20 @@
+describe('Timeline Page',()=>{
+    it('Timeline Page',()=>{
+        cy.openClub("sufc_stage")
+        
+        // cy.wait(2000)
+        cy.get('.btn').click({force:true})
+        // cy.wait(2000)
+        cy.get('#2566371').click({force:true})
+        // cy.wait(2000)
+        cy.get('#timeline-tab').click({force:true})
+        // cy.wait(2000)
+        cy.get('#first_halffirsthalfstart0').click({force:true})
+        cy.wait(2000)
+        cy.get('.vjs-play-control').click({force:true})
+        // cy.wait(2000)
+        // cy.get('.timeline-stats').find("[id='second_halfpedro netoassisted52']").click()
+        // cy.wait(2000)
+        // cy.get('#first_halfboubacar\ kamaraassisted17 > img').click()
+    })
+})

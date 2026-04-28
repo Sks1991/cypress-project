@@ -1,0 +1,25 @@
+describe('Player Page',()=>{
+    it('Player Page',()=>{
+        cy.openClub("urc_rugby_v2")
+            
+        // cy.wait(2000)
+        cy.get('.btn').click()
+        // cy.wait(2000)
+        cy.get('#stormers-vs-Munster-27may2023').click({force:true})
+        // cy.wait(2000)
+        cy.get(':nth-child(3) > .btn').click()
+        // cy.wait(2000)
+        cy.get('#heading1').click()
+        // cy.wait(2000)
+        cy.get('#collapse1 > .card-body > .mb-1 > .col-sm-12 > :nth-child(1) > .checkbox_img > label > .player-actions').click()
+        // cy.wait(2000)
+        cy.get('#collapse1 > .card-body > .mb-1 > .col-sm-12 > .text-center > .btn').click({force:true})
+        // cy.wait(2000)
+        cy.get('#collapse1>.card-body>.player-timeline>.timeline-game-btn>.col-6').contains('Play First Half Game').click({force:true})
+        // cy.wait(2000)
+        cy.get('.swal2-confirm').click({force:true})
+        // cy.wait(2000)
+        cy.get('#collapse1>.card-body>.player-timeline>.timeline-game-btn>.col-6').contains('Play Second Half Game').click({force:true})
+
+    })
+})
